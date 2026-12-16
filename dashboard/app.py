@@ -23,6 +23,13 @@ def load_data():
     return pd.read_csv(DATA_PATH)
 
 edu = load_data()
+edu["Age"] = pd.to_numeric(edu["Age"], errors="coerce")
+
+edu["AgeGroup"] = pd.cut(
+    edu["Age"],
+    bins=[0, 17, 25, 35, 45, float("inf")],
+    labels=["Below 18", "18-25", "26-35", "36-45", "45+"]
+)
 # Initialize filter reset
 if "reset_filters" not in st.session_state:
     st.session_state.reset_filters = False
