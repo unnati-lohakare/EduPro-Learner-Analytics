@@ -70,6 +70,9 @@ The public dataset has been anonymized. Personal names and email addresses have 
 - June recorded the highest monthly enrollment count, while October recorded the lowest.
 
 ## Interactive Dashboard
+🚀 **Live Dashboard:** [Explore EduPro Learner Analytics](https://unnati-lohakare-edupro-learner-analytics-dashboardapp-impmgm.streamlit.app/)
+
+Explore learner demographics, course enrollment patterns, interactive charts, and key performance indicators through the live Streamlit application.
 
 The Streamlit dashboard provides an interactive view of learner and enrollment patterns.
 
