@@ -91,9 +91,7 @@ The Streamlit dashboard provides an interactive view of learner and enrollment p
 - Filtered dataset download.
 - Reset All Filters functionality.
 
-### Dashboard Screenshots
-
-### Dashboard Preview
+### Dashboard Screenshots Preview
 
 ![Learner Participation by Gender](visuals/dashboard_chart_1.png)
 ![Free vs Paid Course Enrollments](visuals/dashboard_chart_2.png)
