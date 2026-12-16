@@ -1,4 +1,4 @@
-# Learner Demographics and Course Enrollment Behavior Analysis – EduPro
+# EduPro | Learner Demographics and Course Enrollment Behavior Analysis
 
 An end-to-end data analytics project exploring learner demographics and online course enrollment patterns using Python, Pandas, NumPy, and an interactive Streamlit dashboard.
 
