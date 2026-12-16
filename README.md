@@ -93,6 +93,15 @@ The Streamlit dashboard provides an interactive view of learner and enrollment p
 
 ### Dashboard Screenshots
 
+### Dashboard Preview
+
+![Learner Participation by Gender](visuals/dashboard_chart_1.png)
+![Free vs Paid Course Enrollments](visuals/dashboard_chart_2.png)
+![Learner Demographics Analysis & Course Category Analysis](visuals/dashboard_chart_3_&_4.png)
+![Course Level Analysis](visuals/dashboard_chart_5.png)
+![Enrollment Trends and Learner Engagement](visuals/dashboard_chart_6.png)
+![Learner Enrollment Concentration](visuals/dashboard_chart_7.png)
+
 Explore the dashboard screenshots in the [visuals folder](visuals/).
 
 ## Repository Structure
